@@ -4,7 +4,7 @@
 
 **A vast procedural 3D open-world sandbox written from scratch.**
 
-[![Version](https://img.shields.io/badge/version-0.0.1_PRE--ALPHA-blue.svg?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/version-0.0.3_PRE--ALPHA-blue.svg?style=for-the-badge)](#)
 [![Platform](https://img.shields.io/badge/platform-WINDOWS-lightgrey.svg?style=for-the-badge)](#)
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C.svg?style=for-the-badge)](#)
 [![Status](https://img.shields.io/badge/status-IN_DEVELOPMENT-orange.svg?style=for-the-badge)](#)
